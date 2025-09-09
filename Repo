@@ -1,0 +1,9 @@
+ContractClaimsPrototype/
+ ├── ContractClaimsPrototype.sln
+ ├── ContractClaimsPrototype/   (project files)
+ ├── docs/
+ │    ├── uml-diagram.png
+ │    ├── ui-mockups.png
+ │    └── report.docx
+ ├── README.md
+ └── .gitignore
